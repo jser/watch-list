@@ -1082,22 +1082,6 @@
   },
   {
     "count": 2,
-    "url": "https://github.com/nodejs/undici",
-    "tags": [
-      "nodejs",
-      "Fetch",
-      "library",
-      "ReleaseNote",
-      "HTTP"
-    ],
-    "example": {
-      "title": "Release v7.1.0 · nodejs/undici",
-      "url": "https://github.com/nodejs/undici/releases/tag/v7.1.0"
-    },
-    "rssUrl": "https://github.com/nodejs/undici/releases.atom"
-  },
-  {
-    "count": 2,
     "url": "https://github.com/prisma/prisma",
     "tags": [
       "prisma",
@@ -1934,6 +1918,21 @@
       "title": "State of Node.js Performance 2024",
       "url": "https://nodesource.com/blog/State-of-Nodejs-Performance-2024"
     }
+  },
+  {
+    "count": 1,
+    "url": "https://github.com/nodejs/undici",
+    "tags": [
+      "nodejs",
+      "HTTP",
+      "Fetch",
+      "library"
+    ],
+    "example": {
+      "title": "Release v7.1.0 · nodejs/undici",
+      "url": "https://github.com/nodejs/undici/releases/tag/v7.1.0"
+    },
+    "rssUrl": "https://github.com/nodejs/undici/releases.atom"
   },
   {
     "count": 1,
@@ -6567,6 +6566,34 @@
     "example": {
       "title": "Ladybird is now in alpha - Ladybird",
       "url": "https://ladybird.org/posts/alpha/"
+    }
+  },
+  {
+    "count": 1,
+    "url": "https://fzakaria.com",
+    "tags": [
+      "WebAssembly",
+      "Docker",
+      "Chromium",
+      "article"
+    ],
+    "example": {
+      "title": "Browser tabs as a container runtime | Farid Zakaria’s Blog",
+      "url": "https://fzakaria.com/2026/11/25/browser-tabs-as-a-container-runtime"
+    }
+  },
+  {
+    "count": 1,
+    "url": "https://nudeps.dev",
+    "tags": [
+      "npm",
+      " Tools",
+      "JavaScript",
+      "module"
+    ],
+    "example": {
+      "title": "Nudeps",
+      "url": "https://nudeps.dev/"
     }
   }
 ]
