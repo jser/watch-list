@@ -314,6 +314,12 @@
     ]
   },
   {
+    "url": "https://fzakaria.com",
+    "feeds": [
+      "https://fzakaria.com/feed.xml"
+    ]
+  },
+  {
     "url": "https://github.blog",
     "feeds": [
       "https://github.blog/feed/",
@@ -402,12 +408,6 @@
     "url": "https://github.com/tc39/ecma262",
     "feeds": [
       "https://github.com/tc39/ecma262/releases.atom"
-    ]
-  },
-  {
-    "url": "https://github.com/nodejs/undici",
-    "feeds": [
-      "https://github.com/nodejs/undici/releases.atom"
     ]
   },
   {
@@ -558,6 +558,12 @@
     "url": "https://github.com/reduxjs/react-redux",
     "feeds": [
       "https://github.com/reduxjs/react-redux/releases.atom"
+    ]
+  },
+  {
+    "url": "https://github.com/nodejs/undici",
+    "feeds": [
+      "https://github.com/nodejs/undici/releases.atom"
     ]
   },
   {

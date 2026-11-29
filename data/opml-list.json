@@ -314,6 +314,12 @@
     ]
   },
   {
+    "url": "https://fzakaria.com",
+    "feeds": [
+      "https://fzakaria.com/feed.xml"
+    ]
+  },
+  {
     "url": "https://github.blog",
     "feeds": [
       "https://github.blog/feed/",
