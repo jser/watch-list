@@ -20,7 +20,7 @@
     }
   },
   {
-    "count": 26,
+    "count": 25,
     "url": "https://github.com/pnpm/pnpm",
     "tags": [
       "pnpm",
@@ -645,36 +645,6 @@
   },
   {
     "count": 4,
-    "url": "https://vite.dev",
-    "tags": [
-      "vite",
-      "ReleaseNote",
-      "serverless"
-    ],
-    "example": {
-      "title": "Vite 8.4 is out! | Vite",
-      "url": "https://vite.dev/blog/announcing-vite8-4"
-    }
-  },
-  {
-    "count": 4,
-    "url": "https://tailwindcss.com",
-    "tags": [
-      "css ",
-      "ReleaseNote",
-      "library",
-      "css",
-      "JavaScript",
-      "OpenSource",
-      "news"
-    ],
-    "example": {
-      "title": "Tailwind Labs is joining Shopify - Tailwind CSS",
-      "url": "https://tailwindcss.com/blog/tailwind-is-joining-shopify"
-    }
-  },
-  {
-    "count": 4,
     "url": "https://survey.devographics.com",
     "tags": [
       "JavaScript",
@@ -784,21 +754,6 @@
       "title": "Webpack 5.111 | webpack",
       "url": "https://webpack.js.org/blog/2026-09-14-webpack-5-111/"
     }
-  },
-  {
-    "count": 3,
-    "url": "https://github.com/reduxjs/redux-toolkit",
-    "tags": [
-      "redux",
-      "library",
-      "ReleaseNote",
-      "performance"
-    ],
-    "example": {
-      "title": "Release v2.10.0 · reduxjs/redux-toolkit",
-      "url": "https://github.com/reduxjs/redux-toolkit/releases/tag/v2.10.0"
-    },
-    "rssUrl": "https://github.com/reduxjs/redux-toolkit/releases.atom"
   },
   {
     "count": 3,
@@ -913,6 +868,23 @@
     "example": {
       "title": "React Native 0.82 - A New Era · React Native",
       "url": "https://reactnative.dev/blog/2025/10/08/react-native-0.82"
+    }
+  },
+  {
+    "count": 3,
+    "url": "https://tailwindcss.com",
+    "tags": [
+      "css ",
+      "library",
+      "ReleaseNote",
+      "css",
+      "JavaScript",
+      "OpenSource",
+      "news"
+    ],
+    "example": {
+      "title": "Tailwind Labs is joining Shopify - Tailwind CSS",
+      "url": "https://tailwindcss.com/blog/tailwind-is-joining-shopify"
     }
   },
   {
@@ -1035,6 +1007,19 @@
   },
   {
     "count": 3,
+    "url": "https://vite.dev",
+    "tags": [
+      "vite",
+      "serverless",
+      "ReleaseNote"
+    ],
+    "example": {
+      "title": "Vite 8.4 is out! | Vite",
+      "url": "https://vite.dev/blog/announcing-vite8-4"
+    }
+  },
+  {
+    "count": 3,
     "url": "https://devongovett.me",
     "tags": [
       "JavaScript",
@@ -1079,20 +1064,6 @@
       "title": "Scrolling is All You Need: Building a Swipeable Sheet | React Aria",
       "url": "https://react-aria.adobe.com/blog/sheet"
     }
-  },
-  {
-    "count": 2,
-    "url": "https://github.com/prisma/prisma",
-    "tags": [
-      "prisma",
-      "TypeScript",
-      "ReleaseNote"
-    ],
-    "example": {
-      "title": "Release 7.0.0 · prisma/prisma",
-      "url": "https://github.com/prisma/prisma/releases/tag/7.0.0"
-    },
-    "rssUrl": "https://github.com/prisma/prisma/releases.atom"
   },
   {
     "count": 2,
@@ -1310,6 +1281,21 @@
       "title": "Valibot v1 - The 1 kB schema library | Valibot",
       "url": "https://valibot.dev/blog/valibot-v1-the-1-kb-schema-library/"
     }
+  },
+  {
+    "count": 2,
+    "url": "https://github.com/reduxjs/redux-toolkit",
+    "tags": [
+      "redux",
+      "ReleaseNote",
+      "performance",
+      "library"
+    ],
+    "example": {
+      "title": "Release v2.10.0 · reduxjs/redux-toolkit",
+      "url": "https://github.com/reduxjs/redux-toolkit/releases/tag/v2.10.0"
+    },
+    "rssUrl": "https://github.com/reduxjs/redux-toolkit/releases.atom"
   },
   {
     "count": 2,
@@ -4401,6 +4387,19 @@
       "title": "Type-safe Composable CSS - styleframe",
       "url": "https://www.styleframe.dev/"
     }
+  },
+  {
+    "count": 1,
+    "url": "https://github.com/prisma/prisma",
+    "tags": [
+      "prisma",
+      "ReleaseNote"
+    ],
+    "example": {
+      "title": "Release 7.0.0 · prisma/prisma",
+      "url": "https://github.com/prisma/prisma/releases/tag/7.0.0"
+    },
+    "rssUrl": "https://github.com/prisma/prisma/releases.atom"
   },
   {
     "count": 1,
