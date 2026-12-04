@@ -1,16 +1,16 @@
 [
   {
-    "count": 62,
+    "count": 60,
     "url": "https://nodejs.org",
     "tags": [
       "nodejs",
       "ReleaseNote",
-      "article",
       "TypeScript",
       "security",
       "news",
       "rlee",
       "nodfe",
+      "article",
       "Fetch",
       "HTTP"
     ],
@@ -90,7 +90,7 @@
     "rssUrl": "https://webkit.org/feed/"
   },
   {
-    "count": 16,
+    "count": 17,
     "url": "https://nextjs.org",
     "tags": [
       "Next.js",
@@ -103,8 +103,8 @@
       "performance"
     ],
     "example": {
-      "title": "Next.js 16.4 | Next.js",
-      "url": "https://nextjs.org/blog/next-16-4"
+      "title": "Next.js 16.5 | Next.js",
+      "url": "https://nextjs.org/blog/next-16-5"
     },
     "rssUrl": "https://nextjs.org/feed.xml"
   },
@@ -1765,36 +1765,6 @@
       "url": "https://zenn.dev/h_yoshikawa0724/articles/2026-11-23-jsconf-jp-2026"
     },
     "rssUrl": "https://zenn.dev/h_yoshikawa0724/feed"
-  },
-  {
-    "count": 1,
-    "url": "https://speakerdeck.com/berlysia/",
-    "tags": [
-      "JavaScript",
-      "ECMAScript",
-      "nodejs",
-      "module",
-      "slide"
-    ],
-    "example": {
-      "title": "JavaScriptのモジュール解決の相互運用性 / JSConf JP 2024 - Interoperability of Module Resolutions in JavaScript - Speaker Deck",
-      "url": "https://speakerdeck.com/berlysia/interoperability-of-module-resolutions-in-javascript"
-    },
-    "rssUrl": "https://speakerdeck.com/berlysia.atom"
-  },
-  {
-    "count": 1,
-    "url": "https://zenn.dev/mizchi/",
-    "tags": [
-      "Chrome",
-      "debug",
-      "article"
-    ],
-    "example": {
-      "title": "DevTools の使い方を可能な限りスクショ付きで解説してみる",
-      "url": "https://zenn.dev/mizchi/scraps/c72e6a55deca18"
-    },
-    "rssUrl": "https://zenn.dev/mizchi/feed"
   },
   {
     "count": 1,
