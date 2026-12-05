@@ -109,7 +109,7 @@
     "rssUrl": "https://nextjs.org/feed.xml"
   },
   {
-    "count": 15,
+    "count": 16,
     "url": "https://devblogs.microsoft.com",
     "tags": [
       "TypeScript",
@@ -120,8 +120,8 @@
       "go"
     ],
     "example": {
-      "title": "Announcing TypeScript 7.1 Beta - TypeScript",
-      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-beta/"
+      "title": "Announcing TypeScript 7.1 RC - TypeScript",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/"
     },
     "rssUrl": "https://devblogs.microsoft.com/typescript/author/danielrosenwasser/feed/"
   },
@@ -178,6 +178,25 @@
     "rssUrl": "https://github.blog/feed/"
   },
   {
+    "count": 14,
+    "url": "https://pnpm.io",
+    "tags": [
+      "pnpm",
+      "security",
+      "article",
+      "ReleaseNote",
+      "npm",
+      "Rust",
+      "server",
+      "document"
+    ],
+    "example": {
+      "title": "pnpm 12.27.0 | pnpm",
+      "url": "https://pnpm.io/blog/releases/12.27.0"
+    },
+    "rssUrl": "https://pnpm.io/blog/rss.xml"
+  },
+  {
     "count": 13,
     "url": "https://deno.com",
     "tags": [
@@ -196,25 +215,6 @@
       "url": "https://deno.com/blog/cloudflare"
     },
     "rssUrl": "https://deno.com/feed"
-  },
-  {
-    "count": 13,
-    "url": "https://pnpm.io",
-    "tags": [
-      "pnpm",
-      "security",
-      "article",
-      "ReleaseNote",
-      "npm",
-      "Rust",
-      "server",
-      "document"
-    ],
-    "example": {
-      "title": "pnpm 12.23.0 | pnpm",
-      "url": "https://pnpm.io/blog/releases/12.23.0"
-    },
-    "rssUrl": "https://pnpm.io/blog/rss.xml"
   },
   {
     "count": 12,
