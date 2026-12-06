@@ -1599,6 +1599,12 @@
     ]
   },
   {
+    "url": "https://github.com/tinybrowser-dev/tinybrowser",
+    "feeds": [
+      "https://github.com/tinybrowser-dev/tinybrowser/releases.atom"
+    ]
+  },
+  {
     "url": "https://hacks.mozilla.org",
     "feeds": [
       "https://hacks.mozilla.org/feed/",

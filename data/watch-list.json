@@ -6539,5 +6539,21 @@
       "title": "Nudeps",
       "url": "https://nudeps.dev/"
     }
+  },
+  {
+    "count": 1,
+    "url": "https://github.com/tinybrowser-dev/tinybrowser",
+    "tags": [
+      "browser",
+      "WebAssembly",
+      "playwright",
+      "Selenium",
+      "servo"
+    ],
+    "example": {
+      "title": "tinybrowser-dev/tinybrowser: A pretty tiny browser you can embed anywhere.",
+      "url": "https://github.com/tinybrowser-dev/tinybrowser"
+    },
+    "rssUrl": "https://github.com/tinybrowser-dev/tinybrowser/releases.atom"
   }
 ]
