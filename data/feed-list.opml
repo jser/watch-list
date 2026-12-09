@@ -366,8 +366,6 @@
 <outline text="www.youtube.com" title="www.youtube.com" type="rss" xmlUrl="https://www.youtube.com/feed/subscriptions"/>
 <outline text="zenn.dev/dinii/" title="zenn.dev/dinii/" type="rss" xmlUrl="https://zenn.dev/p/dinii/feed"/>
 <outline text="zenn.dev/h_yoshikawa0724/" title="zenn.dev/h_yoshikawa0724/" type="rss" xmlUrl="https://zenn.dev/h_yoshikawa0724/feed"/>
-<outline text="zenn.dev/okkun/" title="zenn.dev/okkun/" type="rss" xmlUrl="https://zenn.dev/okkun/feed"/>
-<outline text="zenn.dev/thiry/" title="zenn.dev/thiry/" type="rss" xmlUrl="https://zenn.dev/thiry/feed"/>
 <outline text="zenn.dev/morinokami/" title="zenn.dev/morinokami/" type="rss" xmlUrl="https://zenn.dev/morinokami/feed"/>
 <outline text="zenn.dev/sakito/" title="zenn.dev/sakito/" type="rss" xmlUrl="https://zenn.dev/sakito/feed"/>
 <outline text="zenn.dev/hiruno_tarte/" title="zenn.dev/hiruno_tarte/" type="rss" xmlUrl="https://zenn.dev/hiruno_tarte/feed"/>
