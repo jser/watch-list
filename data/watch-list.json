@@ -1,6 +1,6 @@
 [
   {
-    "count": 60,
+    "count": 61,
     "url": "https://nodejs.org",
     "tags": [
       "nodejs",
@@ -15,8 +15,8 @@
       "HTTP"
     ],
     "example": {
-      "title": "Node.js — Node.js 27.0.0-alpha.0.0.0 (Alpha)",
-      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.0.0"
+      "title": "Node.js — Wednesday, December 9, 2026 Security Releases",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
     }
   },
   {
@@ -35,13 +35,13 @@
     "rssUrl": "https://github.com/pnpm/pnpm/releases.atom"
   },
   {
-    "count": 23,
+    "count": 22,
     "url": "https://developer.chrome.com",
     "tags": [
       "Chrome",
-      "article",
       "ReleaseNote",
       "css",
+      "article",
       "debug",
       "MCP",
       "browser",
@@ -209,25 +209,6 @@
   },
   {
     "count": 12,
-    "url": "https://nuxt.com",
-    "tags": [
-      "Nuxt",
-      "article",
-      "ReleaseNote",
-      "Vue",
-      "UI",
-      "library",
-      "vite",
-      "rspack",
-      "security"
-    ],
-    "example": {
-      "title": "Nuxt 4.7 · Nuxt Blog",
-      "url": "https://nuxt.com/blog/v4-7"
-    }
-  },
-  {
-    "count": 12,
     "url": "https://bun.sh",
     "tags": [
       "Bun",
@@ -251,6 +232,24 @@
       "url": "https://github.com/microsoft/playwright/releases/tag/v1.65.0"
     },
     "rssUrl": "https://github.com/microsoft/playwright/releases.atom"
+  },
+  {
+    "count": 11,
+    "url": "https://nuxt.com",
+    "tags": [
+      "Nuxt",
+      "ReleaseNote",
+      "Vue",
+      "UI",
+      "library",
+      "vite",
+      "rspack",
+      "security"
+    ],
+    "example": {
+      "title": "Nuxt 4.7 · Nuxt Blog",
+      "url": "https://nuxt.com/blog/v4-7"
+    }
   },
   {
     "count": 11,
@@ -777,21 +776,6 @@
   },
   {
     "count": 3,
-    "url": "https://astro.build",
-    "tags": [
-      "astro",
-      "ReleaseNote",
-      "cloudflare",
-      "Rust",
-      "Vite"
-    ],
-    "example": {
-      "title": "Astro 6.0 | Astro",
-      "url": "https://astro.build/blog/astro-6/"
-    }
-  },
-  {
-    "count": 3,
     "url": "https://github.com/npm/cli",
     "tags": [
       "npm",
@@ -1068,23 +1052,6 @@
   },
   {
     "count": 2,
-    "url": "https://chrome.dev",
-    "tags": [
-      "browser",
-      "css ",
-      "document",
-      "example",
-      "Chrome",
-      "css",
-      "article"
-    ],
-    "example": {
-      "title": "CSS Wrapped 2025",
-      "url": "https://chrome.dev/css-wrapped-2025/"
-    }
-  },
-  {
-    "count": 2,
     "url": "https://github.com/mui/base-ui",
     "tags": [
       "React",
@@ -1339,6 +1306,21 @@
     "example": {
       "title": "The Basics of Anchor Positioning",
       "url": "https://ishadeed.com/article/anchor-positioning/"
+    }
+  },
+  {
+    "count": 2,
+    "url": "https://astro.build",
+    "tags": [
+      "astro",
+      "ReleaseNote",
+      "cloudflare",
+      "Rust",
+      "Vite"
+    ],
+    "example": {
+      "title": "Astro 6.0 | Astro",
+      "url": "https://astro.build/blog/astro-6/"
     }
   },
   {
@@ -4517,6 +4499,18 @@
       "url": "https://github.com/gaearon/rscexplorer"
     },
     "rssUrl": "https://github.com/gaearon/rscexplorer/releases.atom"
+  },
+  {
+    "count": 1,
+    "url": "https://chrome.dev",
+    "tags": [
+      "css",
+      "article"
+    ],
+    "example": {
+      "title": "CSS Wrapped 2025",
+      "url": "https://chrome.dev/css-wrapped-2025/"
+    }
   },
   {
     "count": 1,
