@@ -24,12 +24,6 @@
     ]
   },
   {
-    "url": "https://almanac.httparchive.org",
-    "feeds": [
-      "https://almanac.httparchive.org/en/rss.xml"
-    ]
-  },
-  {
     "url": "https://astro.build",
     "feeds": [
       "https://astro.build/rss.xml"
@@ -376,12 +370,6 @@
     "feeds": [
       "https://kaminashi-developer.hatenablog.jp/feed",
       "https://kaminashi-developer.hatenablog.jp/rss"
-    ]
-  },
-  {
-    "url": "https://kurtextrem.de",
-    "feeds": [
-      "https://kurtextrem.de/rss.xml"
     ]
   },
   {
