@@ -1,6 +1,6 @@
 [
   {
-    "count": 61,
+    "count": 60,
     "url": "https://nodejs.org",
     "tags": [
       "nodejs",
@@ -20,7 +20,7 @@
     }
   },
   {
-    "count": 25,
+    "count": 26,
     "url": "https://github.com/pnpm/pnpm",
     "tags": [
       "pnpm",
@@ -29,8 +29,8 @@
       "issue"
     ],
     "example": {
-      "title": "Release pnpm 11.10 · pnpm/pnpm",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v11.10.0"
+      "title": "Release pnpm 12.29 · pnpm/pnpm",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.29.0"
     },
     "rssUrl": "https://github.com/pnpm/pnpm/releases.atom"
   },
@@ -87,12 +87,12 @@
     }
   },
   {
-    "count": 17,
+    "count": 16,
     "url": "https://nextjs.org",
     "tags": [
       "Next.js",
-      "ReleaseNote",
       "article",
+      "ReleaseNote",
       "security",
       "document",
       "React",
@@ -630,20 +630,6 @@
   },
   {
     "count": 4,
-    "url": "https://survey.devographics.com",
-    "tags": [
-      "JavaScript",
-      "Survey",
-      "css",
-      "HTML"
-    ],
-    "example": {
-      "title": "State of JavaScript 2025",
-      "url": "https://survey.devographics.com/ja-JP/survey/state-of-js/2025"
-    }
-  },
-  {
-    "count": 4,
     "url": "https://github.com/lerna-lite/lerna-lite",
     "tags": [
       "npm",
@@ -988,6 +974,20 @@
     "example": {
       "title": "Introducing Phased Package Installations",
       "url": "https://blog.vlt.sh/blog/vlt-build"
+    }
+  },
+  {
+    "count": 3,
+    "url": "https://survey.devographics.com",
+    "tags": [
+      "css",
+      "Survey",
+      "HTML",
+      "JavaScript"
+    ],
+    "example": {
+      "title": "State of JavaScript 2025",
+      "url": "https://survey.devographics.com/ja-JP/survey/state-of-js/2025"
     }
   },
   {
@@ -1683,59 +1683,6 @@
     "example": {
       "title": "JSConf JP 2026 公開資料・Xアカウントリンクまとめ",
       "url": "https://zenn.dev/h_yoshikawa0724/articles/2026-11-23-jsconf-jp-2026"
-    }
-  },
-  {
-    "count": 1,
-    "url": "https://kurtextrem.de",
-    "tags": [
-      "React",
-      "performance",
-      "article"
-    ],
-    "example": {
-      "title": "How To Improve INP: Yield Patterns | Jacob 'Kurt' Groß",
-      "url": "https://kurtextrem.de/posts/improve-inp"
-    }
-  },
-  {
-    "count": 1,
-    "url": "https://medium.com/airtable-eng/",
-    "tags": [
-      "TypeScript",
-      "article",
-      "performance"
-    ],
-    "example": {
-      "title": "A leap in the evolution of Airtable’s codebase: Scaling TypeScript to thousands of projects | by Michael Mitchell | The Airtable Engineering Blog | Dec, 2024 | Medium",
-      "url": "https://medium.com/airtable-eng/a-leap-in-the-evolution-of-airtables-codebase-scaling-typescript-to-thousands-of-projects-734326c3a553"
-    }
-  },
-  {
-    "count": 1,
-    "url": "https://github.com/onlook-dev/onlook",
-    "tags": [
-      "React",
-      "figma",
-      "editor",
-      "software"
-    ],
-    "example": {
-      "title": "onlook-dev/onlook: The open source, local-first Figma for React. Design directly in your live React app and publish your changes to code.",
-      "url": "https://github.com/onlook-dev/onlook"
-    },
-    "rssUrl": "https://github.com/onlook-dev/onlook/releases.atom"
-  },
-  {
-    "count": 1,
-    "url": "https://almanac.httparchive.org",
-    "tags": [
-      "document",
-      "HTTP"
-    ],
-    "example": {
-      "title": "The 2024 Web Almanac",
-      "url": "https://almanac.httparchive.org/en/2024/"
     }
   },
   {
