@@ -722,6 +722,13 @@
     ]
   },
   {
+    "url": "https://wasmgroundup.com",
+    "feeds": [
+      "https://wasmgroundup.com/blog/rss.xml",
+      "https://wasmgroundup.com/blog/atom.xml"
+    ]
+  },
+  {
     "url": "https://web-fragments.dev",
     "feeds": [
       "https://web-fragments.dev/rss.xml"
