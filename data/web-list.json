@@ -6636,5 +6636,20 @@
       "url": "https://github.com/tinybrowser-dev/tinybrowser"
     },
     "rssUrl": "https://github.com/tinybrowser-dev/tinybrowser/releases.atom"
+  },
+  {
+    "count": 1,
+    "url": "https://wasmgroundup.com",
+    "tags": [
+      "WebAssembly",
+      "JavaScript",
+      "compiler",
+      "book"
+    ],
+    "example": {
+      "title": "WebAssembly from the Ground Up",
+      "url": "https://wasmgroundup.com/"
+    },
+    "rssUrl": "https://wasmgroundup.com/blog/rss.xml"
   }
 ]
