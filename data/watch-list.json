@@ -1687,19 +1687,6 @@
   },
   {
     "count": 1,
-    "url": "https://tc39.es",
-    "tags": [
-      "sourcemap",
-      "ecma",
-      "spec"
-    ],
-    "example": {
-      "title": "Source map format specification",
-      "url": "https://tc39.es/ecma426/"
-    }
-  },
-  {
-    "count": 1,
     "url": "https://github.com/lingui/js-lingui?tab=readme-ov-file",
     "tags": [
       "JavaScript",
