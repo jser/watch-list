@@ -1750,21 +1750,6 @@
   },
   {
     "count": 1,
-    "url": "https://github.com/reduxjs/react-redux",
-    "tags": [
-      "redux",
-      "React",
-      "library",
-      "ReleaseNote"
-    ],
-    "example": {
-      "title": "Release v9.2.0 · reduxjs/react-redux",
-      "url": "https://github.com/reduxjs/react-redux/releases/tag/v9.2.0"
-    },
-    "rssUrl": "https://github.com/reduxjs/react-redux/releases.atom"
-  },
-  {
-    "count": 1,
     "url": "https://nodesource.com",
     "tags": [
       "nodejs",
