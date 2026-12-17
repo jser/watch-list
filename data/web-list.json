@@ -794,20 +794,6 @@
   },
   {
     "count": 3,
-    "url": "https://github.com/npm/cli",
-    "tags": [
-      "npm",
-      "ReleaseNote",
-      "CLI"
-    ],
-    "example": {
-      "title": "Release v11.15.0 · npm/cli",
-      "url": "https://github.com/npm/cli/releases/tag/v11.15.0"
-    },
-    "rssUrl": "https://github.com/npm/cli/releases.atom"
-  },
-  {
-    "count": 3,
     "url": "https://github.com/chakra-ui/panda",
     "tags": [
       "pandacs",
@@ -1235,6 +1221,20 @@
       "title": "Standard JSON Schema",
       "url": "https://standardschema.dev/json-schema"
     }
+  },
+  {
+    "count": 2,
+    "url": "https://github.com/npm/cli",
+    "tags": [
+      "npm",
+      "ReleaseNote",
+      "CLI"
+    ],
+    "example": {
+      "title": "Release v11.15.0 · npm/cli",
+      "url": "https://github.com/npm/cli/releases/tag/v11.15.0"
+    },
+    "rssUrl": "https://github.com/npm/cli/releases.atom"
   },
   {
     "count": 2,
