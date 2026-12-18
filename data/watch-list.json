@@ -1,6 +1,6 @@
 [
   {
-    "count": 60,
+    "count": 61,
     "url": "https://nodejs.org",
     "tags": [
       "nodejs",
@@ -15,8 +15,8 @@
       "HTTP"
     ],
     "example": {
-      "title": "Node.js — Wednesday, December 9, 2026 Security Releases",
-      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      "title": "Node.js — Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
     }
   },
   {
@@ -87,6 +87,22 @@
     }
   },
   {
+    "count": 17,
+    "url": "https://devblogs.microsoft.com",
+    "tags": [
+      "TypeScript",
+      "ReleaseNote",
+      "article",
+      "performance",
+      "golang",
+      "go"
+    ],
+    "example": {
+      "title": "Announcing TypeScript 7.1 - TypeScript",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/"
+    }
+  },
+  {
     "count": 16,
     "url": "https://nextjs.org",
     "tags": [
@@ -102,22 +118,6 @@
     "example": {
       "title": "Next.js 16.5 | Next.js",
       "url": "https://nextjs.org/blog/next-16-5"
-    }
-  },
-  {
-    "count": 16,
-    "url": "https://devblogs.microsoft.com",
-    "tags": [
-      "TypeScript",
-      "ReleaseNote",
-      "article",
-      "performance",
-      "golang",
-      "go"
-    ],
-    "example": {
-      "title": "Announcing TypeScript 7.1 RC - TypeScript",
-      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/"
     }
   },
   {
