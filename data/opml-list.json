@@ -606,13 +606,6 @@
     ]
   },
   {
-    "url": "https://speakerdeck.com/kirik/",
-    "feeds": [
-      "https://speakerdeck.com/kirik.atom",
-      "https://speakerdeck.com/kirik.rss"
-    ]
-  },
-  {
     "url": "https://speakerdeck.com/dora1998/",
     "feeds": [
       "https://speakerdeck.com/dora1998.atom",
@@ -935,12 +928,6 @@
     "url": "https://zenn.dev/h_yoshikawa0724/",
     "feeds": [
       "https://zenn.dev/h_yoshikawa0724/feed"
-    ]
-  },
-  {
-    "url": "https://zenn.dev/morinokami/",
-    "feeds": [
-      "https://zenn.dev/morinokami/feed"
     ]
   },
   {
