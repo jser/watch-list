@@ -67,6 +67,7 @@
 <outline text="github.com/storybookjs/storybook" title="github.com/storybookjs/storybook" type="rss" xmlUrl="https://github.com/storybookjs/storybook/releases.atom"/>
 <outline text="github.com/nuxt/nuxt" title="github.com/nuxt/nuxt" type="rss" xmlUrl="https://github.com/nuxt/nuxt/releases.atom"/>
 <outline text="github.com/tc39/ecma262" title="github.com/tc39/ecma262" type="rss" xmlUrl="https://github.com/tc39/ecma262/releases.atom"/>
+<outline text="github.com/voidzero-dev/vite-plus" title="github.com/voidzero-dev/vite-plus" type="rss" xmlUrl="https://github.com/voidzero-dev/vite-plus/releases.atom"/>
 <outline text="github.com/remix-run/react-router" title="github.com/remix-run/react-router" type="rss" xmlUrl="https://github.com/remix-run/react-router/releases.atom"/>
 <outline text="github.com/google/zx" title="github.com/google/zx" type="rss" xmlUrl="https://github.com/google/zx/releases.atom"/>
 <outline text="github.com/web-infra-dev/rspack" title="github.com/web-infra-dev/rspack" type="rss" xmlUrl="https://github.com/web-infra-dev/rspack/releases.atom"/>
@@ -85,7 +86,7 @@
 <outline text="github.com/qunitjs/qunit" title="github.com/qunitjs/qunit" type="rss" xmlUrl="https://github.com/qunitjs/qunit/releases.atom"/>
 <outline text="github.com/dy/jz" title="github.com/dy/jz" type="rss" xmlUrl="https://github.com/dy/jz/releases.atom"/>
 <outline text="github.com/solidjs/solid" title="github.com/solidjs/solid" type="rss" xmlUrl="https://github.com/solidjs/solid/releases.atom"/>
-<outline text="github.com/voidzero-dev/vite-plus" title="github.com/voidzero-dev/vite-plus" type="rss" xmlUrl="https://github.com/voidzero-dev/vite-plus/releases.atom"/>
+<outline text="github.com/TypeStrong/ts-loader" title="github.com/TypeStrong/ts-loader" type="rss" xmlUrl="https://github.com/TypeStrong/ts-loader/releases.atom"/>
 <outline text="github.com/vercel/swr" title="github.com/vercel/swr" type="rss" xmlUrl="https://github.com/vercel/swr/releases.atom"/>
 <outline text="github.com/vueuse/vueuse" title="github.com/vueuse/vueuse" type="rss" xmlUrl="https://github.com/vueuse/vueuse/releases.atom"/>
 <outline text="github.com/facebookexperimental/Recoil" title="github.com/facebookexperimental/Recoil" type="rss" xmlUrl="https://github.com/facebookexperimental/Recoil/releases.atom"/>
@@ -258,11 +259,11 @@
 <outline text="github.com/QwikDev/partytown" title="github.com/QwikDev/partytown" type="rss" xmlUrl="https://github.com/QwikDev/partytown/releases.atom"/>
 <outline text="github.com/vercel-labs/tsc-ts" title="github.com/vercel-labs/tsc-ts" type="rss" xmlUrl="https://github.com/vercel-labs/tsc-ts/releases.atom"/>
 <outline text="github.com/obsidianmd/pele" title="github.com/obsidianmd/pele" type="rss" xmlUrl="https://github.com/obsidianmd/pele/releases.atom"/>
-<outline text="github.com/TypeStrong/ts-loader" title="github.com/TypeStrong/ts-loader" type="rss" xmlUrl="https://github.com/TypeStrong/ts-loader/releases.atom"/>
 <outline text="github.com/whatwg/html" title="github.com/whatwg/html" type="rss" xmlUrl="https://github.com/whatwg/html/releases.atom"/>
 <outline text="github.com/expo/exact" title="github.com/expo/exact" type="rss" xmlUrl="https://github.com/expo/exact/releases.atom"/>
 <outline text="github.com/foliojs/fontkit" title="github.com/foliojs/fontkit" type="rss" xmlUrl="https://github.com/foliojs/fontkit/releases.atom"/>
 <outline text="github.com/tinybrowser-dev/tinybrowser" title="github.com/tinybrowser-dev/tinybrowser" type="rss" xmlUrl="https://github.com/tinybrowser-dev/tinybrowser/releases.atom"/>
+<outline text="github.com/mermaid-js/mermaid" title="github.com/mermaid-js/mermaid" type="rss" xmlUrl="https://github.com/mermaid-js/mermaid/releases.atom"/>
 <outline text="hacks.mozilla.org" title="hacks.mozilla.org" type="rss" xmlUrl="https://hacks.mozilla.org/feed/"/>
 <outline text="ics.media" title="ics.media" type="rss" xmlUrl="https://ics.media/feed/atom.xml"/>
 <outline text="ishadeed.com" title="ishadeed.com" type="rss" xmlUrl="https://ishadeed.com/feed.xml"/>

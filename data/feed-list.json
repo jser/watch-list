@@ -393,6 +393,12 @@
     ]
   },
   {
+    "url": "https://github.com/voidzero-dev/vite-plus",
+    "feeds": [
+      "https://github.com/voidzero-dev/vite-plus/releases.atom"
+    ]
+  },
+  {
     "url": "https://github.com/remix-run/react-router",
     "feeds": [
       "https://github.com/remix-run/react-router/releases.atom"
@@ -501,9 +507,9 @@
     ]
   },
   {
-    "url": "https://github.com/voidzero-dev/vite-plus",
+    "url": "https://github.com/TypeStrong/ts-loader",
     "feeds": [
-      "https://github.com/voidzero-dev/vite-plus/releases.atom"
+      "https://github.com/TypeStrong/ts-loader/releases.atom"
     ]
   },
   {
@@ -1539,12 +1545,6 @@
     ]
   },
   {
-    "url": "https://github.com/TypeStrong/ts-loader",
-    "feeds": [
-      "https://github.com/TypeStrong/ts-loader/releases.atom"
-    ]
-  },
-  {
     "url": "https://github.com/whatwg/html",
     "feeds": [
       "https://github.com/whatwg/html/releases.atom"
@@ -1566,6 +1566,12 @@
     "url": "https://github.com/tinybrowser-dev/tinybrowser",
     "feeds": [
       "https://github.com/tinybrowser-dev/tinybrowser/releases.atom"
+    ]
+  },
+  {
+    "url": "https://github.com/mermaid-js/mermaid",
+    "feeds": [
+      "https://github.com/mermaid-js/mermaid/releases.atom"
     ]
   },
   {
