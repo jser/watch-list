@@ -1081,6 +1081,22 @@
     "rssUrl": "https://react-aria.adobe.com/blog.xml"
   },
   {
+    "count": 3,
+    "url": "https://github.com/voidzero-dev/vite-plus",
+    "tags": [
+      "vite",
+      "CLI",
+      "Tools",
+      "ReleaseNote",
+      "security"
+    ],
+    "example": {
+      "title": "Release vite-plus v1.11.1 · voidzero-dev/vite-plus",
+      "url": "https://github.com/voidzero-dev/vite-plus/releases/tag/v1.11.1"
+    },
+    "rssUrl": "https://github.com/voidzero-dev/vite-plus/releases.atom"
+  },
+  {
     "count": 2,
     "url": "https://github.com/remix-run/react-router",
     "tags": [
@@ -1685,21 +1701,6 @@
   },
   {
     "count": 2,
-    "url": "https://github.com/voidzero-dev/vite-plus",
-    "tags": [
-      "vite",
-      "CLI",
-      "Tools",
-      "ReleaseNote"
-    ],
-    "example": {
-      "title": "Release vite-plus v1.4.0 · voidzero-dev/vite-plus",
-      "url": "https://github.com/voidzero-dev/vite-plus/releases/tag/v1.4.0"
-    },
-    "rssUrl": "https://github.com/voidzero-dev/vite-plus/releases.atom"
-  },
-  {
-    "count": 2,
     "url": "https://better-auth.com",
     "tags": [
       "TypeScript",
@@ -1732,6 +1733,20 @@
       "url": "https://zenn.dev/h_yoshikawa0724/articles/2026-11-23-jsconf-jp-2026"
     },
     "rssUrl": "https://zenn.dev/h_yoshikawa0724/feed"
+  },
+  {
+    "count": 2,
+    "url": "https://github.com/TypeStrong/ts-loader",
+    "tags": [
+      "TypeScript",
+      "webpack",
+      "ReleaseNote"
+    ],
+    "example": {
+      "title": "Release v10.0.0 · TypeStrong/ts-loader",
+      "url": "https://github.com/TypeStrong/ts-loader/releases/tag/v10.0.0"
+    },
+    "rssUrl": "https://github.com/TypeStrong/ts-loader/releases.atom"
   },
   {
     "count": 1,
@@ -6351,20 +6366,6 @@
   },
   {
     "count": 1,
-    "url": "https://github.com/TypeStrong/ts-loader",
-    "tags": [
-      "TypeScript",
-      "webpack",
-      "ReleaseNote"
-    ],
-    "example": {
-      "title": "Release v10.0.0-beta.0 · TypeStrong/ts-loader",
-      "url": "https://github.com/TypeStrong/ts-loader/releases/tag/v10.0.0-beta.0"
-    },
-    "rssUrl": "https://github.com/TypeStrong/ts-loader/releases.atom"
-  },
-  {
-    "count": 1,
     "url": "https://blog.x.com",
     "tags": [
       "React",
@@ -6527,5 +6528,20 @@
       "url": "https://wasmgroundup.com/"
     },
     "rssUrl": "https://wasmgroundup.com/blog/rss.xml"
+  },
+  {
+    "count": 1,
+    "url": "https://github.com/mermaid-js/mermaid",
+    "tags": [
+      "JavaScript",
+      "library",
+      "diagram",
+      "ReleaseNote"
+    ],
+    "example": {
+      "title": "Release mermaid@13.0.0 · mermaid-js/mermaid",
+      "url": "https://github.com/mermaid-js/mermaid/releases/tag/mermaid%4013.0.0"
+    },
+    "rssUrl": "https://github.com/mermaid-js/mermaid/releases.atom"
   }
 ]
