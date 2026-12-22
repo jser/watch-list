@@ -1100,21 +1100,6 @@
   },
   {
     "count": 2,
-    "url": "https://github.com/remix-run/react-router",
-    "tags": [
-      "React",
-      "Remix",
-      "library",
-      "ReleaseNote"
-    ],
-    "example": {
-      "title": "react-router/CHANGELOG.md at main · remix-run/react-router",
-      "url": "https://github.com/remix-run/react-router/blob/main/CHANGELOG.md#v752"
-    },
-    "rssUrl": "https://github.com/remix-run/react-router/releases.atom"
-  },
-  {
-    "count": 2,
     "url": "https://github.com/google/zx",
     "tags": [
       "nodejs",
@@ -1749,20 +1734,6 @@
       "url": "https://github.com/TypeStrong/ts-loader/releases/tag/v10.0.0"
     },
     "rssUrl": "https://github.com/TypeStrong/ts-loader/releases.atom"
-  },
-  {
-    "count": 1,
-    "url": "https://martinfowler.com",
-    "tags": [
-      "Design",
-      "UI",
-      "architecture",
-      "article"
-    ],
-    "example": {
-      "title": "Design Token-Based UI Architecture",
-      "url": "https://martinfowler.com/articles/design-token-based-ui-architecture.html"
-    }
   },
   {
     "count": 1,
@@ -2777,6 +2748,20 @@
       "url": "https://github.com/unnoq/orpc?tab=readme-ov-file"
     },
     "rssUrl": "https://github.com/unnoq/orpc?tab=readme-ov-file/releases.atom"
+  },
+  {
+    "count": 1,
+    "url": "https://github.com/remix-run/react-router",
+    "tags": [
+      "React",
+      "library",
+      "ReleaseNote"
+    ],
+    "example": {
+      "title": "react-router/CHANGELOG.md at main · remix-run/react-router",
+      "url": "https://github.com/remix-run/react-router/blob/main/CHANGELOG.md#v752"
+    },
+    "rssUrl": "https://github.com/remix-run/react-router/releases.atom"
   },
   {
     "count": 1,
