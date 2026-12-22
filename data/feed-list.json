@@ -399,12 +399,6 @@
     ]
   },
   {
-    "url": "https://github.com/remix-run/react-router",
-    "feeds": [
-      "https://github.com/remix-run/react-router/releases.atom"
-    ]
-  },
-  {
     "url": "https://github.com/google/zx",
     "feeds": [
       "https://github.com/google/zx/releases.atom"
@@ -720,6 +714,12 @@
     "url": "https://github.com/unnoq/orpc?tab=readme-ov-file",
     "feeds": [
       "https://github.com/unnoq/orpc?tab=readme-ov-file/releases.atom"
+    ]
+  },
+  {
+    "url": "https://github.com/remix-run/react-router",
+    "feeds": [
+      "https://github.com/remix-run/react-router/releases.atom"
     ]
   },
   {
