@@ -1737,20 +1737,6 @@
   },
   {
     "count": 1,
-    "url": "https://github.com/vercel/swr",
-    "tags": [
-      "React",
-      "library",
-      "ReleaseNote"
-    ],
-    "example": {
-      "title": "Release v2.3.0 · vercel/swr",
-      "url": "https://github.com/vercel/swr/releases/tag/v2.3.0"
-    },
-    "rssUrl": "https://github.com/vercel/swr/releases.atom"
-  },
-  {
-    "count": 1,
     "url": "https://qiita.com/advent-calendar/",
     "tags": [
       "React",
