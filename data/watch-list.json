@@ -223,24 +223,6 @@
   },
   {
     "count": 11,
-    "url": "https://nuxt.com",
-    "tags": [
-      "Nuxt",
-      "ReleaseNote",
-      "Vue",
-      "UI",
-      "library",
-      "vite",
-      "rspack",
-      "security"
-    ],
-    "example": {
-      "title": "Nuxt 4.7 · Nuxt Blog",
-      "url": "https://nuxt.com/blog/v4-7"
-    }
-  },
-  {
-    "count": 11,
     "url": "https://eslint.org",
     "tags": [
       "ESLint",
@@ -345,6 +327,23 @@
     "example": {
       "title": "Cloudflare Workers and Containers now support inbound TCP connections and gRPC | The Cloudflare Blog",
       "url": "https://blog.cloudflare.com/grpc-workers/"
+    }
+  },
+  {
+    "count": 10,
+    "url": "https://nuxt.com",
+    "tags": [
+      "Vue",
+      "UI",
+      "library",
+      "ReleaseNote",
+      "vite",
+      "rspack",
+      "security"
+    ],
+    "example": {
+      "title": "Nuxt 4.7 · Nuxt Blog",
+      "url": "https://nuxt.com/blog/v4-7"
     }
   },
   {
@@ -1053,23 +1052,6 @@
       "url": "https://github.com/voidzero-dev/vite-plus/releases/tag/v1.11.1"
     },
     "rssUrl": "https://github.com/voidzero-dev/vite-plus/releases.atom"
-  },
-  {
-    "count": 2,
-    "url": "https://github.com/google/zx",
-    "tags": [
-      "nodejs",
-      "ShellScript",
-      "library",
-      "ReleaseNote",
-      "JavaScript",
-      "Tools"
-    ],
-    "example": {
-      "title": "Release 8.5.0 — Flow Splitter · google/zx",
-      "url": "https://github.com/google/zx/releases/tag/8.5.0"
-    },
-    "rssUrl": "https://github.com/google/zx/releases.atom"
   },
   {
     "count": 2,
@@ -2296,6 +2278,21 @@
       "title": "Announcing Rsdoctor 1.0 - Rsdoctor",
       "url": "https://rsdoctor.dev/blog/release/release-note-1_0"
     }
+  },
+  {
+    "count": 1,
+    "url": "https://github.com/google/zx",
+    "tags": [
+      "JavaScript",
+      "nodejs",
+      "Tools",
+      "ReleaseNote"
+    ],
+    "example": {
+      "title": "Release 8.5.0 — Flow Splitter · google/zx",
+      "url": "https://github.com/google/zx/releases/tag/8.5.0"
+    },
+    "rssUrl": "https://github.com/google/zx/releases.atom"
   },
   {
     "count": 1,
@@ -6372,6 +6369,20 @@
     "example": {
       "title": "Elyx — Design with your agents, right where you build",
       "url": "https://elyx.design/"
+    }
+  },
+  {
+    "count": 1,
+    "url": "https://rstest.rs",
+    "tags": [
+      "JavaScript",
+      "test",
+      "rspack",
+      "ReleaseNote"
+    ],
+    "example": {
+      "title": "Rstest 1.0: Testing at the Speed of Rspack - Rstest",
+      "url": "https://rstest.rs/blog/announcing-1-0"
     }
   }
 ]
