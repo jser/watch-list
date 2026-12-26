@@ -1055,22 +1055,6 @@
   },
   {
     "count": 2,
-    "url": "https://kaminashi-developer.hatenablog.jp",
-    "tags": [
-      "ServiceWorker",
-      "article",
-      "Fetch",
-      "TypeScript",
-      "JavaScript",
-      "HTTP"
-    ],
-    "example": {
-      "title": "フロントエンド API コール時のエラーハンドリングを軽く整理（Fetch API・typescript-fetch・TanStack Query） - カミナシ エンジニアブログ",
-      "url": "https://kaminashi-developer.hatenablog.jp/entry/2025/04/30/080000"
-    }
-  },
-  {
-    "count": 2,
     "url": "https://github.com/web-infra-dev/rspack",
     "tags": [
       "rspack",
@@ -1653,19 +1637,6 @@
       "url": "https://github.com/TypeStrong/ts-loader/releases/tag/v10.0.0"
     },
     "rssUrl": "https://github.com/TypeStrong/ts-loader/releases.atom"
-  },
-  {
-    "count": 1,
-    "url": "https://qiita.com/advent-calendar/",
-    "tags": [
-      "React",
-      "accessibility",
-      "article"
-    ],
-    "example": {
-      "title": "React Ariaの実装読むぞ - Qiita Advent Calendar 2024 - Qiita",
-      "url": "https://qiita.com/advent-calendar/2024/react-aria"
-    }
   },
   {
     "count": 1,
@@ -2647,6 +2618,21 @@
       "url": "https://github.com/remix-run/react-router/blob/main/CHANGELOG.md#v752"
     },
     "rssUrl": "https://github.com/remix-run/react-router/releases.atom"
+  },
+  {
+    "count": 1,
+    "url": "https://kaminashi-developer.hatenablog.jp",
+    "tags": [
+      "Fetch",
+      "TypeScript",
+      "JavaScript",
+      "article",
+      "HTTP"
+    ],
+    "example": {
+      "title": "フロントエンド API コール時のエラーハンドリングを軽く整理（Fetch API・typescript-fetch・TanStack Query） - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/2025/04/30/080000"
+    }
   },
   {
     "count": 1,
