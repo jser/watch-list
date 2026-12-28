@@ -2115,6 +2115,12 @@
     ]
   },
   {
+    "url": "https://www.prisma.io",
+    "feeds": [
+      "https://www.prisma.io/blog/rss.xml"
+    ]
+  },
+  {
     "url": "https://www.projectwallace.com",
     "feeds": [
       "https://www.projectwallace.com/blog/feed.xml"

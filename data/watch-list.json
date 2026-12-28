@@ -6370,5 +6370,33 @@
       "title": "Rstest 1.0: Testing at the Speed of Rspack - Rstest",
       "url": "https://rstest.rs/blog/announcing-1-0"
     }
+  },
+  {
+    "count": 1,
+    "url": "https://waypoint.reduxjs.org",
+    "tags": [
+      "React",
+      "redux",
+      "RSC",
+      "library"
+    ],
+    "example": {
+      "title": "Redux Waypoint | Full-stack React, powered by Redux.",
+      "url": "https://waypoint.reduxjs.org/"
+    }
+  },
+  {
+    "count": 1,
+    "url": "https://www.prisma.io",
+    "tags": [
+      "prisma",
+      "ReleaseNote",
+      "TypeScript",
+      "database"
+    ],
+    "example": {
+      "title": "Prisma ORM 8 is here, and it's a big deal",
+      "url": "https://www.prisma.io/blog/prisma-orm-8"
+    }
   }
 ]
