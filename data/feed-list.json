@@ -399,12 +399,6 @@
     ]
   },
   {
-    "url": "https://github.com/web-infra-dev/rspack",
-    "feeds": [
-      "https://github.com/web-infra-dev/rspack/releases.atom"
-    ]
-  },
-  {
     "url": "https://github.com/jsdom/jsdom",
     "feeds": [
       "https://github.com/jsdom/jsdom/releases.atom"
@@ -990,6 +984,12 @@
     "url": "https://github.com/cedarjs/cedar",
     "feeds": [
       "https://github.com/cedarjs/cedar/releases.atom"
+    ]
+  },
+  {
+    "url": "https://github.com/web-infra-dev/rspack",
+    "feeds": [
+      "https://github.com/web-infra-dev/rspack/releases.atom"
     ]
   },
   {
@@ -1728,15 +1728,6 @@
     "url": "https://panda-css.com",
     "feeds": [
       "https://panda-css.com/rss.xml"
-    ]
-  },
-  {
-    "url": "https://piccalil.li",
-    "feeds": [
-      "https://piccalil.li/feed.xml",
-      "https://piccalil.li/articles.xml",
-      "https://piccalil.li/links.xml",
-      "https://piccalil.li/the-index/feed.xml"
     ]
   },
   {
