@@ -20,7 +20,7 @@
     }
   },
   {
-    "count": 26,
+    "count": 25,
     "url": "https://github.com/pnpm/pnpm",
     "tags": [
       "pnpm",
@@ -1055,21 +1055,6 @@
   },
   {
     "count": 2,
-    "url": "https://github.com/web-infra-dev/rspack",
-    "tags": [
-      "rspack",
-      "security",
-      "ReleaseNote",
-      "issue"
-    ],
-    "example": {
-      "title": "Planned breaking changes for Rspack 2.0 · web-infra-dev/rspack · Discussion #9270",
-      "url": "https://github.com/web-infra-dev/rspack/discussions/9270"
-    },
-    "rssUrl": "https://github.com/web-infra-dev/rspack/releases.atom"
-  },
-  {
-    "count": 2,
     "url": "https://e18e.dev",
     "tags": [
       "performance",
@@ -1637,34 +1622,6 @@
       "url": "https://github.com/TypeStrong/ts-loader/releases/tag/v10.0.0"
     },
     "rssUrl": "https://github.com/TypeStrong/ts-loader/releases.atom"
-  },
-  {
-    "count": 1,
-    "url": "https://zero.rocicorp.dev",
-    "tags": [
-      "JavaScript",
-      "React",
-      "WebSocket",
-      "library",
-      "database"
-    ],
-    "example": {
-      "title": "Zero Docs",
-      "url": "https://zero.rocicorp.dev/"
-    }
-  },
-  {
-    "count": 1,
-    "url": "https://piccalil.li",
-    "tags": [
-      "css ",
-      "article",
-      "fonts"
-    ],
-    "example": {
-      "title": "Why I’m excited about text-box-trim as a designer - Piccalilli",
-      "url": "https://piccalil.li/blog/why-im-excited-about-text-box-trim-as-a-designer/"
-    }
   },
   {
     "count": 1,
@@ -3873,6 +3830,19 @@
       "url": "https://github.com/cedarjs/cedar"
     },
     "rssUrl": "https://github.com/cedarjs/cedar/releases.atom"
+  },
+  {
+    "count": 1,
+    "url": "https://github.com/web-infra-dev/rspack",
+    "tags": [
+      "rspack",
+      "issue"
+    ],
+    "example": {
+      "title": "Planned breaking changes for Rspack 2.0 · web-infra-dev/rspack · Discussion #9270",
+      "url": "https://github.com/web-infra-dev/rspack/discussions/9270"
+    },
+    "rssUrl": "https://github.com/web-infra-dev/rspack/releases.atom"
   },
   {
     "count": 1,

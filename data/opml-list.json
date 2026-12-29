@@ -483,15 +483,6 @@
     ]
   },
   {
-    "url": "https://piccalil.li",
-    "feeds": [
-      "https://piccalil.li/feed.xml",
-      "https://piccalil.li/articles.xml",
-      "https://piccalil.li/links.xml",
-      "https://piccalil.li/the-index/feed.xml"
-    ]
-  },
-  {
     "url": "https://pikku.dev",
     "feeds": [
       "https://pikku.dev/blog/rss.xml",
