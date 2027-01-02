@@ -6532,5 +6532,18 @@
       "url": "https://www.prisma.io/blog/prisma-orm-8"
     },
     "rssUrl": "https://www.prisma.io/blog/rss.xml"
+  },
+  {
+    "count": 1,
+    "url": "https://intlayer.org",
+    "tags": [
+      "i18n",
+      "library",
+      "ReleaseNote"
+    ],
+    "example": {
+      "title": "What's new in Intlayer v10? Features and migration from v9 | Intlayer",
+      "url": "https://intlayer.org/doc/releases/v10"
+    }
   }
 ]
