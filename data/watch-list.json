@@ -6368,5 +6368,18 @@
       "title": "Prisma ORM 8 is here, and it's a big deal",
       "url": "https://www.prisma.io/blog/prisma-orm-8"
     }
+  },
+  {
+    "count": 1,
+    "url": "https://intlayer.org",
+    "tags": [
+      "i18n",
+      "library",
+      "ReleaseNote"
+    ],
+    "example": {
+      "title": "What's new in Intlayer v10? Features and migration from v9 | Intlayer",
+      "url": "https://intlayer.org/doc/releases/v10"
+    }
   }
 ]
